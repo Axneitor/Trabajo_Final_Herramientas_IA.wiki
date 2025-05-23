@@ -7,3 +7,6 @@ Entorno de computación interactivo que funciona en un ambiente web y soporta m�
 ## Pandas
 La librería Pandas fue desarrollada por Wes McKinney, facilitando la manipulación de datos mediante la incorporación de estructuras como los DataFrames y Series, lo que la hace más intuitiva y eficiente al momento de gestionar información. En particular, los DataFrames brindaron una estructura en dos dimensiones que permite la limpieza, transformación y agregación de datos de forma sencilla, utilizando la menor cantidad de código posible. Además, incorpora la posibilidad de trabajar con series temporales, facilitando la fusión y unión de datos, así como el manejo efectivo de datos faltantes, estableciendo un nuevo estándar en el análisis de datos (Kamlofsky, Manzano & López Yse, 2024).
 
+## SQLite3
+Consiste en un motor de base de datos liviano, orientado a no requerir un servidor exclusivo, lo que facilita la gestión de datos tanto a nivel local como remoto. Python, mediante la interfaz sqlite3, permite conectar, consultar y modificar bases de datos SQLite de forma directa, a través de scripts que pueden elaborarse utilizando otras estructuras como Pandas (Sahoo & Mohapatra, 2016). 
+
