@@ -4,4 +4,6 @@ En la presente investigación se han utilizado herramientas y librerias importan
 ## JupyterLab
 Entorno de computación interactivo que funciona en un ambiente web y soporta múltiples lenguajes de programación. Actualmente, la comunidad lo ha adoptado especialmente en el sector educativo. Está dedicado a combinar código para capturar, analizar y visualizar datos en un solo documento, comúnmente conocido como notebook. Al igual que otras herramientas, como Google Colab, permite el trabajo colaborativo, lo que la convierte en una herramienta ideal para el análisis de datos (Nasir et al., 2025).
 
-##
+## Pandas
+La librería Pandas fue desarrollada por Wes McKinney, facilitando la manipulación de datos mediante la incorporación de estructuras como los DataFrames y Series, lo que la hace más intuitiva y eficiente al momento de gestionar información. En particular, los DataFrames brindaron una estructura en dos dimensiones que permite la limpieza, transformación y agregación de datos de forma sencilla, utilizando la menor cantidad de código posible. Además, incorpora la posibilidad de trabajar con series temporales, facilitando la fusión y unión de datos, así como el manejo efectivo de datos faltantes, estableciendo un nuevo estándar en el análisis de datos (Kamlofsky, Manzano & López Yse, 2024).
+
