@@ -1,1 +1,2 @@
-Bibliografía
+# Bibliografía
+- Nasir, J., Shahmoradi, S., Wang, C., Bruno, B., & Dillenbourg, P. (2025). Jupyter Analytics: A Toolkit for Collecting, Analyzing, and Visualizing Learning Activities in Jupyter. En Proceedings of the 2025 ACM Conference on Learning at Scale (pp. 1–10). Association for Computing Machinery. https://doi.org/10.1145/3641554.3701971
