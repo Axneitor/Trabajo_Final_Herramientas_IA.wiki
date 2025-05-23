@@ -2,3 +2,4 @@
 - Nasir, J., Shahmoradi, S., Wang, C., Bruno, B., & Dillenbourg, P. (2025). _Jupyter Analytics: A Toolkit for Collecting, Analyzing, and Visualizing Learning Activities in Jupyter. En Proceedings of the 2025 ACM Conference on Learning at Scale (pp. 1–10).__ Association for Computing Machinery. https://doi.org/10.1145/3641554.3701971
 - Kamlofsky, J., Manzano, F., & López Yse, D. (2024). _Tareas ETL más simples con Pandas: Funciones útiles aplicadas sobre datos públicos._ Revista Abierta de Informática Aplicada, 8(1), 35–58. https://doi.org/10.59471/raia2024204
 - Sahoo, S. K., & Mohapatra, D. P. (2016). A comparative study of regression model and machine learning techniques in software effort estimation. _2016 International Conference on Computing, Communication and Automation (ICCCA)_, 1–7. https://doi.org/10.1109/CCAA.2016.7813816
+- Tosi, L. (2013). _Learning matplotlib._ Packt Publishing Ltd. Recuperado de https://books.google.com.ec/books?id=8Fs3AgAAQBAJ
