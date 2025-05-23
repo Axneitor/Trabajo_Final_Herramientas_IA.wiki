@@ -10,3 +10,5 @@ La librería Pandas fue desarrollada por Wes McKinney, facilitando la manipulaci
 ## SQLite3
 Consiste en un motor de base de datos liviano, orientado a no requerir un servidor exclusivo, lo que facilita la gestión de datos tanto a nivel local como remoto. Python, mediante la interfaz sqlite3, permite conectar, consultar y modificar bases de datos SQLite de forma directa, a través de scripts que pueden elaborarse utilizando otras estructuras como Pandas (Sahoo & Mohapatra, 2016). 
 
+## Matplotlib
+En el entorno de visualización, esta librería en Python genera gráficos estáticos, dinámicos e interactivos de alta calidad. Su entorno, similar a MATLAB, resulta familiar para quienes provienen de otros lenguajes orientados a la actividad científica. Además, permite exportar gráficos en varios formatos de salida, como PNG, PS, entre otros. También es compatible con múltiples entornos de ventanas, como GTK+, wxWidgets, Qt, etc., lo que ofrece una amplia variedad de tipos de gráficos y una gran flexibilidad en su presentación (Tosi, 2013).
