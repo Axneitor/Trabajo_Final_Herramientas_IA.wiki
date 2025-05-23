@@ -1,0 +1,2 @@
+# Marco Teórico
+En la presente investigación se han utilizado herramientas y librerias importantes que facilitan la manipulación, sincronización y presentacion de los datos obtenidos de diferentes fuentes integrados a un entorno de desarrollo.
