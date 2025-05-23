@@ -12,3 +12,11 @@ Consiste en un motor de base de datos liviano, orientado a no requerir un servid
 
 ## Matplotlib
 En el entorno de visualización, esta librería en Python genera gráficos estáticos, dinámicos e interactivos de alta calidad. Su entorno, similar a MATLAB, resulta familiar para quienes provienen de otros lenguajes orientados a la actividad científica. Además, permite exportar gráficos en varios formatos de salida, como PNG, PS, entre otros. También es compatible con múltiples entornos de ventanas, como GTK+, wxWidgets, Qt, etc., lo que ofrece una amplia variedad de tipos de gráficos y una gran flexibilidad en su presentación (Tosi, 2013).
+
+## Bokeh
+Es una librería de visualización orientada a la web que trabaja de manera dinámica, permitiendo la creación de dashboards que pueden integrarse directamente con el lenguaje HTML. Lo interesante de este tipo de librerías es su vinculación directa con tecnologías como JavaScript para la creación de visualizaciones, sin necesidad de que el usuario escriba el código manualmente (Bokeh Development Team, 2024).
+
+## PyGWalker(Python binding for Graphic Walker)
+En el contexto del análisis visual exploratorio, PyGWalker es una librería que ofrece asistencia en la ejecución del análisis de datos mediante una interfaz ligera e intuitiva. Esta permite al usuario trabajar con una arquitectura modular flexible y adaptable a múltiples entornos computacionales que requieren el manejo de diferentes volúmenes de datos y complejidades. Actualmente, la mayoría de los investigadores la integran en sus propias aplicaciones y estudios que integran librerías como Pandas (Sahoo & Mohapatra, 2016).
+
+La implementación de todas estas tecnologías ha conformado una suite robusta que ha facilitado el desarrollo de esta investigación, desde su fase inicial de estructuración hasta su etapa final de interpretación visual.
