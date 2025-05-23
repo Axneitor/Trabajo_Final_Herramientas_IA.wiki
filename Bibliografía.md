@@ -3,3 +3,5 @@
 - Kamlofsky, J., Manzano, F., & López Yse, D. (2024). _Tareas ETL más simples con Pandas: Funciones útiles aplicadas sobre datos públicos._ Revista Abierta de Informática Aplicada, 8(1), 35–58. https://doi.org/10.59471/raia2024204
 - Sahoo, S. K., & Mohapatra, D. P. (2016). A comparative study of regression model and machine learning techniques in software effort estimation. _2016 International Conference on Computing, Communication and Automation (ICCCA)_, 1–7. https://doi.org/10.1109/CCAA.2016.7813816
 - Tosi, L. (2013). _Learning matplotlib._ Packt Publishing Ltd. Recuperado de https://books.google.com.ec/books?id=8Fs3AgAAQBAJ
+- Bokeh Development Team. (2024). _Bokeh: Python interactive visualization library_. https://docs.bokeh.org/en/latest/
+- Yu, Y., Shen, L., Long, F., Qu, H., & Chen, H. (2024). PyGWalker: Asistente sobre la marcha para el análisis exploratorio de datos visuales. _2024 IEEE Visualization and Visual Analytics (VIS), 6–10_. https://doi.org/10.1109/VIS55277.2024.00009
