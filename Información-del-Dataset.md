@@ -24,7 +24,7 @@ La base de datos está compuesta por 32 variables, que describen múltiples aspe
 * reservation_status, reservation_status_date: Estado final de la reserva y la fecha en que dicho estado fue asignado.
 
 ### Observaciones
-Aunque la mayoría de los campos se encuentran completos, algunas columnas presentan valores nulos. Este conjunto de datos representa un escenario ideal para el desarrollo de análisis enfocados en el sector hotelero, tales como la predicción de cancelaciones, la segmentación del perfil del cliente, o la evaluación de estrategias comerciales para establecimientos similares.
+Este conjunto de datos representa un escenario ideal para el desarrollo de análisis enfocados en el sector hotelero, tales como la predicción de cancelaciones, la segmentación del perfil del cliente, o la evaluación de estrategias comerciales para establecimientos similares.
 
 ## Base de datos SQL - viajes.db
 Como se mencionó anteriormente, el archivo original fue depurado para eliminar cualquier información personal. Por esta razón, para la realización de la práctica se generó un segundo conjunto de datos, utilizando SQLite3 en combinación con la librería Faker, la cual permite crear datos ficticios como nombres, apellidos, países, entre otros. Esta estrategia nos permitió cumplir con los objetivos de la práctica sin comprometer la privacidad ni utilizar datos reales.
