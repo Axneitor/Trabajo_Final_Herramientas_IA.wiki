@@ -23,7 +23,7 @@ La base de datos está compuesta por 32 variables, que describen múltiples aspe
 * total_of_special_requests: Cantidad de solicitudes especiales realizadas por el cliente.
 * reservation_status, reservation_status_date: Estado final de la reserva y la fecha en que dicho estado fue asignado.
 
-## Observaciones
+### Observaciones
 Aunque la mayoría de los campos se encuentran completos, algunas columnas presentan valores nulos. Este conjunto de datos representa un escenario ideal para el desarrollo de análisis enfocados en el sector hotelero, tales como la predicción de cancelaciones, la segmentación del perfil del cliente, o la evaluación de estrategias comerciales para establecimientos similares.
 
 ## Base de datos SQL - viajes.db
