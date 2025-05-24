@@ -35,7 +35,6 @@ A través de un script en Python, se generaron los datos aleatorios que fueron p
 * nombre: Primer nombre generado aleatoriamente.
 * apellido: Apellido generado aleatoriamente.
 * email: Dirección de correo electrónico ficticia.
-* pais_origen: País de origen ficticio.
 * ciudad_origen: Ciudad de origen ficticia.
 * dias_viaje: Duración del viaje en días, con un valor aleatorio entre 1 y 100.
 
