@@ -15,3 +15,6 @@ En este entorno colocamos todos los archivos necesarios para la práctica y nos 
 
 ![Figura 2: Estructura del entorno virtual con JupyterLab y librerías instaladas](https://github.com/user-attachments/assets/d4ac4f8f-4444-4921-8588-6c0066d8b428)
 *Figura 2. Estructura del entorno virtual, que incluye JupyterLab y las librerías necesarias para el desarrollo del proyecto.*
+
+
+zdasd
