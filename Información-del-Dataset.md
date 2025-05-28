@@ -1,6 +1,6 @@
 # Información del Dataset
 ## Archivo CSV - hotel_bookings
-Nuestra investigación se basa en un conjunto de datos en formato CSV, titulado hotel_bookings.csv, que contiene información sobre aproximadamente 119,000 reservas hoteleras realizadas en un hotel urbano y un resort. Esta base de datos permite llevar a cabo investigaciones relacionadas con el comportamiento del cliente, análisis de cancelaciones, patrones de reserva, entre otros escenarios relevantes. Los datos personales han sido eliminados, y el conjunto se encuentra disponible de manera gratuita en Kaggle.
+Nuestra investigación se basa en un conjunto de datos en formato CSV, titulado hotel_bookings.csv, que contiene información sobre aproximadamente 119,000 reservas hoteleras realizadas en un hotel urbano y un resort. Esta base de datos permite llevar a cabo investigaciones relacionadas con el comportamiento del cliente, análisis de cancelaciones, patrones de reserva, entre otros escenarios relevantes. Los datos personales han sido eliminados, y el conjunto se encuentra disponible de manera gratuita en Kaggle en la siguiente dirección electrónica: https://www.kaggle.com/datasets/qucwang/hotel-bookings-analysis-dataset.
 
 El conjunto de datos fue inicialmente recopilado por Nuno Antonio, Ana Almeida y Luis Nunes en febrero de 2019, y posteriormente fue descargado, limpiado y adaptado en febrero de 2020 por Thomas Mock y Antoine Bichat. Algunas modificaciones adicionales han sido realizadas por distintos autores a lo largo del tiempo.
 
