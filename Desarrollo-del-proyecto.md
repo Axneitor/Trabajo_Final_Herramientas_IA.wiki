@@ -17,4 +17,11 @@ En este entorno colocamos todos los archivos necesarios para la práctica y nos 
 *Figura 2. Estructura del entorno virtual, que incluye JupyterLab y las librerías necesarias para el desarrollo del proyecto.*
 
 
-zdasd
+Una vez que tuvimos todas las herramientas necesarias instaladas, procedimos a iniciarlo para comenzar a trabajar. Al ejecutar el comando correspondiente, JupyterLab se abre automáticamente en el navegador predeterminado del sistema, brindándonos un entorno interactivo desde el cual podemos gestionar archivos y escribir código.
+
+Ya dentro de JupyterLab, lo primero que hicimos fue crear un nuevo archivo tipo notebook, que nos permitió empezar a escribir y ejecutar el código necesario para el desarrollo del proyecto como se observa en la Figura 3.
+
+![Figura 3: Vista de JupyterLab en el navegador](https://github.com/user-attachments/assets/f130374e-4bf5-4441-bc5f-ae7ba4836a58)
+*Figura 3. Vista de JupyterLab abierto en el navegador, con un notebook creado para iniciar el desarrollo del código del proyecto.*
+
+
