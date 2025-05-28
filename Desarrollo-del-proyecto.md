@@ -24,4 +24,14 @@ Ya dentro de JupyterLab, lo primero que hicimos fue crear un nuevo archivo tipo 
 ![Figura 3: Vista de JupyterLab en el navegador](https://github.com/user-attachments/assets/f130374e-4bf5-4441-bc5f-ae7ba4836a58)
 *Figura 3. Vista de JupyterLab abierto en el navegador, con un notebook creado para iniciar el desarrollo del código del proyecto.*
 
+## Carga e integración de datos
+
+Continuando con la preparación del proyecto, creamos una carpeta específica destinada a contener las bases de datos utilizadas. Además de estos archivos, en esa misma carpeta incluimos un script en Python encargado de crear las tablas dentro de la base de datos.
+
+También desarrollamos un segundo script, cuyo propósito fue llenar esas tablas con datos falsos generados de forma automática. Esto nos permitió simular un conjunto de datos realistas y trabajar con una base funcional para las pruebas y el análisis posteriores como se observa en la Figura 4.
+
+![Figura 4: Carpeta con base de datos y scripts en Python](https://github.com/user-attachments/assets/75354975-8240-409e-b9bc-9a727d782db7)
+*Figura 4. Estructura de la carpeta que contiene la base de datos y los scripts en Python para la creación y carga de datos.*
+
+
 
