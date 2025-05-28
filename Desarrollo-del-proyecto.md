@@ -33,5 +33,12 @@ También desarrollamos un segundo script, cuyo propósito fue llenar esas tablas
 ![Figura 4: Carpeta con base de datos y scripts en Python](https://github.com/user-attachments/assets/75354975-8240-409e-b9bc-9a727d782db7)
 *Figura 4. Estructura de la carpeta que contiene la base de datos y los scripts en Python para la creación y carga de datos.*
 
+Una vez que la base de datos estuvo levantada y cargada con los datos falsos, el siguiente paso fue unir esa información con los datos provenientes de un archivo CSV, correspondiente a un hotel. Para poder realizar la unión entre ambas fuentes de datos, fue necesario asegurarnos de que existiera un identificador común. Por esta razón, agregamos una columna en el archivo CSV que sirviera como clave, la cual también estaría presente en la base de datos. Esta correspondencia permitió vincular correctamente los registros y preparar los datos para un análisis conjunto.
+
+Posteriormente, procedimos a importar las librerías necesarias para llevar a cabo la integración de las dos fuentes de datos. Utilizamos la librería sqlite3 para establecer la conexión con la base de datos. A través de esta herramienta, configuramos la cadena de conexión que nos permitió acceder a los datos almacenados en la base. Una vez realizada la conexión, aplicamos el código correspondiente para unir los datos de la base con la información contenida en el archivo CSV, logrando así una estructura integrada lista para el análisis como se observa en la Figura 5.
+
+![Figura 5: Código de conexión y unión de datos](https://github.com/user-attachments/assets/7075d4e4-9dd5-4611-afb9-5f4ff1234aa0)
+*Figura 5. Código en Python que muestra la conexión a la base de datos con `sqlite3` y la unión con los datos del archivo CSV.*
+
 
 
