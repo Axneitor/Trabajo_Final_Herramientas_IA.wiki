@@ -1,7 +1,9 @@
-El presente proyecto tiene como finalidad integrar los datos provenientes de dos fuentes diferentes: un archivo CSV y una base de datos. En este trabajo de investigación se utilizó la plataforma JupyterLab, que permite trabajar con código y visualizaciones para mostrar los resultados.
+En la actualidad la inteligencia artificial tiene la capacidad de integrar y analizar información que se obtiene de diferentes fuentes y lo convierte en una herramienta importante para la ciencia de datos. Esta unión permite realizar un análisis profundo y obtener resultados completos y precisos.
 
-Mediante la utilización de la librería sqlite3, se logró conectar JupyterLab con una base de datos, mientras que con la librería pandas se cargaron los datos del archivo CSV. Con los datos obtenidos, procedimos a realizar la unión entre estas dos fuentes de datos y llevar a cabo un análisis conjunto en un entorno práctico.
+El presente proyecto se basó en la utilización de datos provenientes de fuentes diferentes: un archivo en formato CSV y una base de datos relacional. Para el desarrollo del trabajo se utilizó la plataforma JupyterLab, que permite trabajar con código en Python para manipular, analizar y visualizar los datos que generan resultados.
 
-Para el apartado de exploración y visualización de los datos, se incorporaron las librerías pygwalker, bokeh y matplotlib, las cuales generaron representaciones gráficas que posteriormente interpretamos, identificando patrones en los datos combinados.
+El objetivo principal de este trabajo es la integración de diferentes fuentes de datos mediante el uso de librerías como sqlite3, que permite conectar JupyterLab con una base de datos relacional, y pandas, que se utilizó para cargar los datos desde un archivo CSV. Con la información obtenida, se procedió a unir ambas fuentes y realizar un análisis conjunto en un entorno práctico.
+
+Una vez integradas las dos fuentes de datos se realizó la exploración y visualización de los datos, para ello se incorporaron las librerías pygwalker, bokeh y matplotlib, las cuales generaron representaciones gráficas de diferentes problematicas que fueron posteriormente fueron interpretadas visualmente, permitiendo idetntificar patrones en los datos combinados.
 
 Finalmente, la experiencia nos permitió demostrar y fortalecer nuestras habilidades y competencias en el manejo de datos provenientes de diferentes orígenes, utilizando tanto herramientas disponibles como otras que fueron investigadas y aplicadas durante el desarrollo del proyecto.
