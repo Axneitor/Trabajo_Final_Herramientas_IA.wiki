@@ -4,6 +4,6 @@ El presente proyecto se basó en la utilización de datos provenientes de fuente
 
 El objetivo principal de este trabajo es la integración de diferentes fuentes de datos mediante el uso de librerías como sqlite3, que permite conectar JupyterLab con una base de datos relacional, y pandas, que se utilizó para cargar los datos desde un archivo CSV. Con la información obtenida, se procedió a unir ambas fuentes y realizar un análisis conjunto en un entorno práctico.
 
-Una vez integradas las dos fuentes de datos se realizó la exploración y visualización de los datos, para ello se incorporaron las librerías pygwalker, bokeh y matplotlib, las cuales generaron representaciones gráficas de diferentes problematicas que fueron posteriormente fueron interpretadas visualmente, permitiendo idetntificar patrones en los datos combinados.
+Una vez integradas las dos fuentes de datos, se llevó a cabo la exploración y visualización de la información. Para ello, se incorporaron las librerías pygwalker, bokeh y matplotlib, las cuales generaron representaciones gráficas de distintas problemáticas que fueron posteriormente interpretadas visualmente, permitiendo identificar patrones en los datos combinados.
 
 Finalmente, la experiencia nos permitió demostrar y fortalecer nuestras habilidades y competencias en el manejo de datos provenientes de diferentes orígenes, utilizando tanto herramientas disponibles como otras que fueron investigadas y aplicadas durante el desarrollo del proyecto.
