@@ -6,4 +6,4 @@ El objetivo principal de este trabajo es la integración de diferentes fuentes d
 
 Una vez integradas las dos fuentes de datos, se llevó a cabo la exploración y visualización de la información. Para ello, se incorporaron las librerías pygwalker, bokeh y matplotlib, las cuales generaron representaciones gráficas de distintas problemáticas que fueron posteriormente interpretadas visualmente, permitiendo identificar patrones en los datos combinados.
 
-Finalmente, la experiencia nos permitió demostrar y fortalecer nuestras habilidades y competencias en el manejo de datos provenientes de diferentes orígenes, utilizando tanto herramientas disponibles como otras que fueron investigadas y aplicadas durante el desarrollo del proyecto.
+En el presente trabajo se demuestra habilidades y competencias en el manejo de datos provenientes de diferentes orígenes, utilizando tanto herramientas disponibles como otras que fueron investigadas y aplicadas durante el desarrollo del proyecto.
