@@ -8,7 +8,9 @@
 
 * Después de crear el repositorio, el siguiente paso fue generar un entorno virtual. La idea era tener un espacio controlado donde pudiéramos organizar y ejecutar el proyecto sin interferencias de otros programas o librerías que tengamos instaladas en el sistema.
 
-* En este entorno colocamos todos los archivos necesarios para la práctica y nos aseguramos de instalar, desde el inicio, todas las librerías que íbamos a utilizar. Esto nos ayudó a mantener todo en un solo lugar y a evitar posibles errores de compatibilidad. Además de instalar las librerías, también configuramos JupyterLab dentro de ese mismo entorno como observamos en la Figura 2. 
+* En este entorno colocamos todos los archivos necesarios para la práctica y nos aseguramos de instalar, desde el inicio, todas las librerías que íbamos a utilizar. Esto nos ayudó a mantener todo en un solo lugar y a evitar posibles errores de compatibilidad. Además de instalar las librerías, también configuramos JupyterLab dentro de ese mismo entorno como observamos en la Figura 2.
+
+Nota: en el proyecto se puede encontar el archivo requirements.txt
 
 ![Figura 2: Estructura del entorno virtual con JupyterLab y librerías instaladas](https://github.com/user-attachments/assets/d4ac4f8f-4444-4921-8588-6c0066d8b428)
 *Figura 2. Estructura del entorno virtual, que incluye JupyterLab y las librerías necesarias para el desarrollo del proyecto.*
