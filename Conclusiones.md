@@ -1,6 +1,6 @@
 # Conclusiones
 * Al finalizar el proyecto, se logró con éxito la integración de las dos fuentes de datos previstas: la base descargada desde la web y la generada localmente mediante un script en Python. Esta fusión permitió llevar a cabo la práctica de forma completa, cumpliendo con los objetivos planteados y fortaleciendo nuestras competencias en manejo e integración de datos provenientes de distintos orígenes.
 
-* El porceso de consumo, tratamiento y análisis de los conjuntos de datos se llevó a cabo de manera satisfactoria, emplenado herramientas adecuadas para cada etapa. En este sentido, la librería Pandas desempeñó un papel fundamental en la gestión, limpieza y manipulación de los datos empleados en este proyecto.
+* El proceso de consumo, tratamiento y análisis de los conjuntos de datos se llevó a cabo de manera satisfactoria, emplenado herramientas adecuadas para cada etapa. En este sentido, la librería Pandas desempeñó un papel fundamental en la gestión, limpieza y manipulación de los datos empleados en este proyecto.
 
 * Se generaron con éxito diversas visualizaciones empleando las librerías Pygwalker, Bokeh y Matplotlib. La experiencia con Pygwalker fue particularmente positiva, destacándose por su interfaz intuitiva y facilidad de uso. Por otro lado, el uso de Bokeh y Matplotlib presentó ciertas dificultades, ya que requieren un mayor nivel de conocimiento técnico y comprensión de su documentación.
